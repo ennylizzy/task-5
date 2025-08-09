@@ -1,0 +1,8 @@
+{
+  "name": "Jane",
+  "subject_scores": {
+    "Math": 85,
+    "English": 78,
+    "Science": 92
+  }
+}

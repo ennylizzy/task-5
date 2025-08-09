@@ -1,0 +1,5 @@
+POST /notes/
+{
+  "title": "meeting",
+  "content": "Discuss project updates at 10am"
+}
